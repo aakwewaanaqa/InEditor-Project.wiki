@@ -24,3 +24,8 @@ private bool boolean
 
 Our attribute `InEditor` is made to tell our `BaseInEditor` to know that<br/>
 `field` named boolean wants to be drawn and taken care of in `Inspecotr`.
+
+## Summery
+
+It is clean, fast and intuitive.<br/>
+We want it for every user to do with little effort quickly creating friendly to view `Editor`.
