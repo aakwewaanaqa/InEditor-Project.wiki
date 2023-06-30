@@ -1,0 +1,26 @@
+# The Attribute Power
+
+Attribute has power of marking codes with viewer or Editor only data.<br/>
+Why should we write data that only belongs to `Edit Time`?<br/>
+It has a lot of reason. For making foot notes, properties of code, compiling, ect.<br/>
+But in this project we want the `attribute` is made to read by `Editor` of `Monobehaviour` or so called `Component`.
+
+## Unity Attribute
+
+```C#
+[SerializeField]
+private bool boolean
+```
+The class put inside the square bracket, `SerializeField` is telling the Unity Editor.<br/>
+The Unity Editor will know the `field` named `boolean` wants to be seralize.
+
+## InEditor Attribute
+
+```C#
+[InEditor]
+[SerializeField]
+private bool boolean
+```
+
+Our attribute `InEditor` is made to tell our `BaseInEditor` to know that<br/>
+`field` named boolean wants to drawn and take care of in `Inspecotr`.
