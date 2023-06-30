@@ -12,7 +12,7 @@ But in this project we want the `attribute` is made to read by `Editor` of `Mono
 private bool boolean
 ```
 The class put inside the square bracket, `SerializeField` is telling the Unity Editor.<br/>
-The Unity Editor will know the `field` named `boolean` wants to be seralize.
+The Unity Editor will know the `field` named `boolean` wants to be serialize or save.
 
 ## InEditor Attribute
 
