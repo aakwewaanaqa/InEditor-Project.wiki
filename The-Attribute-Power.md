@@ -23,4 +23,4 @@ private bool boolean
 ```
 
 Our attribute `InEditor` is made to tell our `BaseInEditor` to know that<br/>
-`field` named boolean wants to drawn and take care of in `Inspecotr`.
+`field` named boolean wants to be drawn and taken care of in `Inspecotr`.
