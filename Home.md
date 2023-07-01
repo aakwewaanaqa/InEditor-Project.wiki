@@ -7,8 +7,8 @@
 
 Attribute has power of marking codes with viewer or Editor only data.<br/>
 Why should we write data that only belongs to `Edit Time`?<br/>
-It has a lot of reason. For making foot notes, properties of code, compiling, ect.<br/>
-But in this project we want the `attribute` is made to read by `Editor` of `Monobehaviour` or so called `Component`.
+There have a lot of reason, for making foot notes, properties of code, compiling, ect.<br/>
+But in this project we want the `attribute` is made to read by `Editor` of `Monobehaviour` or so called `Component`, to tell Unity Editor to draw in the `Inspector`. By that, we save time not write codes that repeatedly occurred in little context just to let `field` to be shown in the `Inspector`.
 
 ### Unity Attribute
 
