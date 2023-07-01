@@ -5,7 +5,7 @@
 
 ## The Attribute Power
 
-Attribute has power of marking codes with viewer or Editor only data. Why should we write data that only belongs to `Edit Time`? There have a lot of reason, for making foot notes, properties of code, compiling, ect. But in this project we want the `attribute` is made to read by `Editor` of `Monobehaviour` or so called `Component`, to tell Unity Editor to draw in the `Inspector`. By that, we save time not write codes that repeatedly occurred in little context just to let `field` to be shown in the `Inspector`.
+Attribute has power of marking codes with viewer or Editor only data. Why should we write data that only belongs to `Edit Time`? There have a lot of reason, for making foot notes, properties of code, compiling, ect. But in this project we want the `attribute` is made to read by `Editor` of `Monobehaviour` or so called `Component`, to tell Unity Editor to draw in the `Inspector`. By that, we save time not to write codes that repeatedly occurred in little context just to let `field` to be shown in the `Inspector`.
 
 ### Unity Attribute
 
